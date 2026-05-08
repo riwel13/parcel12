@@ -1,0 +1,2 @@
+let e=new Date("September 13, 2026"),t=document.querySelector('[data-value="days"]'),a=document.querySelector('[data-value="hours"]'),o=document.querySelector('[data-value="mins"]'),r=document.querySelector('[data-value="secs"]'),l=setInterval(()=>{let n=e-new Date;if(n<=0)return void clearInterval(l);let u=Math.floor(n/864e5),c=Math.floor(n%864e5/36e5),d=Math.floor(n%36e5/6e4),v=Math.floor(n%6e4/1e3);t.textContent=u,a.textContent=c,o.textContent=d,r.textContent=v},1e3);
+//# sourceMappingURL=parcel12.077e4971.js.map
